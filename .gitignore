@@ -1,0 +1,12 @@
+venv18/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+*.log
+chroma_db/
+faiss_index/
